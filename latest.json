@@ -1,0 +1,7 @@
+{
+    "version":  "1.2.0",
+    "versionCode":  5,
+    "apkUrl":  "https://github.com/tonthatnhatminh0712/ninetyone-notify-updates/releases/download/v1.2.0/NinetyOne-Notify-v1.2.0.apk",
+    "sha256":  "43a8a1c77bea5ddf524a4ebe053c9092a0032175789ac61f4fbabbc2d07976d0",
+    "notes":  "Đồng bộ icon 1:1 \u0026 font Inter v4, ưu tiên mở WebApp Finance, tích hợp cập nhật trực tuyến (OTA) xác thực SHA-256."
+}
