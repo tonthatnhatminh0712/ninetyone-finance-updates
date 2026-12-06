@@ -1,7 +1,7 @@
 {
-  "version": "2.0.0",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/tonthatnhatminh0712/ninetyone-notify-updates/releases/download/v2.0.0/NinetyOne-Notify-v2.0.0.apk",
-  "sha256": "b431cfb5c9bbf7bf8d403bcdf70867fd4822dcd4d23f5a2036842de50a8dd2e0",
-  "notes": "Hợp nhất thành 1 ứng dụng NinetyOne Finance duy nhất: giao diện Finance trực tiếp + đồng bộ Techcombank 1 chạm + nút cập nhật OTA trên thanh trên cùng."
+    "version":  "2.0.1",
+    "versionCode":  8,
+    "apkUrl":  "https://github.com/tonthatnhatminh0712/ninetyone-finance-updates/releases/download/v2.0.1/NinetyOne-Finance-v2.0.1.apk",
+    "sha256":  "d49d8761a871d0bac00db8472c6544712f075d7f8a280fb3abe76584079dd2ec",
+    "notes":  "Hợp nhất vào monorepo NinetyOne-Finance (com.ninetyone.finance), vá dứt điểm khoảng hở kép trên/dưới và đồng bộ màu thanh điều hướng."
 }
