@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "versionCode": 6,
-  "apkUrl": "https://github.com/tonthatnhatminh0712/ninetyone-notify-updates/releases/download/v1.2.1/NinetyOne-Notify-v1.2.1.apk",
-  "sha256": "5d05eb0fd3f1c1e84414b964726f3d3e7fb0b00a21c64d61f945df12cf4bbe83",
-  "notes": "Nút cập nhật luôn hiện trên thanh trên cùng, sửa 3 tầng ưu tiên mở WebApp Finance và tự động đồng bộ OTA."
+  "version": "2.0.0",
+  "versionCode": 7,
+  "apkUrl": "https://github.com/tonthatnhatminh0712/ninetyone-notify-updates/releases/download/v2.0.0/NinetyOne-Notify-v2.0.0.apk",
+  "sha256": "b431cfb5c9bbf7bf8d403bcdf70867fd4822dcd4d23f5a2036842de50a8dd2e0",
+  "notes": "Hợp nhất thành 1 ứng dụng NinetyOne Finance duy nhất: giao diện Finance trực tiếp + đồng bộ Techcombank 1 chạm + nút cập nhật OTA trên thanh trên cùng."
 }
